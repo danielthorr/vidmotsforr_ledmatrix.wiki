@@ -9,8 +9,8 @@
 | 29.10 Þri | Reyndi að koma raspberry pi upp | Las mér til um og reyndi að stilla RPi |
 | 1.11 Fös | Fjarverandi |
 | 5.11 Þri | Gerði tilbúið fyrir framhald | Setti upp github síðuna og annað gert tilbúið |
-| 8.11 Fös |  |
-| 12.11 Þri |  |
+| 8.11 Fös | Veikur |
+| 12.11 Þri | Veikur |
 | 15.11 Fös |  |
 | 19.11 Þri |  |
 | 22.11 Fös |  |
