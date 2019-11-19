@@ -11,7 +11,7 @@
 | 5.11 Þri | Gerði tilbúið fyrir framhald | Setti upp github síðuna og annað gert tilbúið |
 | 8.11 Fös | Veikur |
 | 12.11 Þri | Veikur |
-| 15.11 Fös |  |
+| 15.11 Fös | Upplýsingasöfnun | Sigmar var að lóða svo ég ákvað að skoða RPi stýrikerfið og kóða frá adafruit |
 | 19.11 Þri |  |
 | 22.11 Fös |  |
 | 26.11 Þri |  |
