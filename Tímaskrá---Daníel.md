@@ -12,12 +12,8 @@
 | 8.11 Fös | Veikur |
 | 12.11 Þri | Veikur |
 | 15.11 Fös | Upplýsingasöfnun | Sigmar var að lóða svo ég ákvað að skoða RPi stýrikerfið og kóða frá adafruit |
-| 19.11 Þri |  |
-| 22.11 Fös |  |
-| 26.11 Þri |  |
-| 29.11 Fös |  |
-| 3.12 Þri |  |
-| 6.12 Fös |  |
-| 10.12 Þri |  |
-| 13.12 Fös |  |
-| 17.12 Þri |  |
+| 19.11 Þri | Sama og fyrir ofan | Sigmar var að lóða á meðan ég hélt áfram að lesa og læra |
+| 22.11 Fös | Frí |
+| 26.11 Þri | Fjarverandi |
+| 29.11 Fös | Fjarverandi |
+| 3.12 Þri | Custom kóði | Reyndum eins og við gátum að búa til custom kóða fyrir led matrix-ið |
